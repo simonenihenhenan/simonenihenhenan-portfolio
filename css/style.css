@@ -92,6 +92,9 @@ h2 { font-size: clamp(28px,3.2vw,40px); letter-spacing: -1px; }
 .contact-form { display: flex; flex-direction: column; gap: 14px; }.contact-form input,.contact-form textarea { width: 100%; color: var(--text); background: var(--surface-2); border: 1px solid var(--border); outline: none; border-radius: 10px; padding: 16px; font-size: 13px; transition: border .2s; }.contact-form input:focus,.contact-form textarea:focus { border-color: var(--red); }.contact-form textarea { min-height: 145px; resize: vertical; }.submit-btn { width: 100%; border: 0; }.form-hint { color: var(--muted); font-size: 10px; }
 footer { padding: 24px 7.5%; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; }
 footer .logo { margin: 0 auto 0 0; text-align:left; font-size:25px; font-weight: 800; color: white;}
+body.light-mode footer .logo {
+    color: black;
+}
 footer p { margin: 0 0 0 auto; text-align: right; font-size: 20px:}
 .floating-button { position: fixed; right: 22px; z-index: 900; width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--border); color: var(--text); background: var(--surface-2); box-shadow: var(--shadow); font-size: 21px; transition: transform .25s; }.floating-button:hover { transform: scale(1.08); }.theme-toggle { bottom: 94px; }.whatsapp { bottom: 24px; color: white; background: #16c963; border: 0; font-size: 26px; box-shadow: 0 0 22px rgba(22,201,99,.3); }
 .image-modal { position: fixed; inset: 0; z-index: 2000; display: none; align-items: center; justify-content: center; padding: 50px; background: rgba(0,0,0,.92); }.image-modal.show { display: flex; }.image-modal img { max-width: 92vw; max-height: 85vh; object-fit: contain; }.modal-close { position: absolute; top: 18px; right: 30px; color: white; border: 0; background: none; font-size: 42px; }
