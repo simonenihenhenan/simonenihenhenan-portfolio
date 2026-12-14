@@ -83,7 +83,13 @@ h2 { font-size: clamp(28px,3.2vw,40px); letter-spacing: -1px; }
 .project-card { width: 280px; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; background: var(--surface-2); color: var(--text); text-align: center; padding: 0; transition: transform .3s; }
 .project-card:hover { transform: translateY(-6px); }.project-card img { width: 100%; height: 190px; object-fit: cover; background: #ddd; }.project-info { display: flex; flex-direction: column; padding: 17px 10px 20px; }.project-info strong { font-size: 16px; }.project-info small { color: var(--muted); font-size: 12px; margin-top: 3px; }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: center; max-width: 1080px; margin: auto; }.contact-copy h2 { max-width: 450px; }.contact-copy > p:not(.eyebrow) { color: var(--muted); font-size: 14px; margin: 18px 0 24px; }.contact-detail { display: flex; align-items: center; gap: 14px; color: var(--text); font-size: 13px; margin: 15px 0; }.contact-detail i { color: var(--red); width: 16px; }
-.location-text { color:#ffffff !important }
+.location-text {
+    color: #ffffff;
+}
+
+body.light-mode .location-text {
+    color: #111111 !important;
+}
 .linkedin {transition: all 0.3s ease-in-out; display: inline-block; background: var(--red); color: white; padding: 10px 20px; border-radius:16px; text-decoration:none; font-size:13px; transition:0.3s  }
 .linkedin:hover { background:#b5121b; transform: translateY(-5px) scale(1.05); box-shadow: 0 8px 20px rgba(217,0,13,.22); cursor: pointer; }
 .linkedin i { color:#ffffff; transition: transform 0.3s ease; }
