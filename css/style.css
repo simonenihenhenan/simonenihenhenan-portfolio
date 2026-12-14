@@ -84,7 +84,7 @@ h2 { font-size: clamp(28px,3.2vw,40px); letter-spacing: -1px; }
 .project-card:hover { transform: translateY(-6px); }.project-card img { width: 100%; height: 190px; object-fit: cover; background: #ddd; }.project-info { display: flex; flex-direction: column; padding: 17px 10px 20px; }.project-info strong { font-size: 16px; }.project-info small { color: var(--muted); font-size: 12px; margin-top: 3px; }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: center; max-width: 1080px; margin: auto; }.contact-copy h2 { max-width: 450px; }.contact-copy > p:not(.eyebrow) { color: var(--muted); font-size: 14px; margin: 18px 0 24px; }.contact-detail { display: flex; align-items: center; gap: 14px; color: var(--text); font-size: 13px; margin: 15px 0; }.contact-detail i { color: var(--red); width: 16px; }
 .location-text {
-    color: #ffffff;
+    color: #ffffff !important;
 }
 
 body.light-mode .location-text {
